@@ -143,6 +143,3 @@ Check that the session file is still present and that the script is being run fr
 
 This project is an independent utility and is not affiliated with Telegram. Use it only with channels and content you are authorized to access, download, and repost. Follow Telegram's terms and applicable copyright and privacy laws.
 
-## License
-
-No license has been specified for this repository yet. Until one is added, the project should not be assumed to grant permission to reuse, modify, or distribute its code.
