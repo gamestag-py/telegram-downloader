@@ -80,7 +80,7 @@ Use a public channel link or an entity that your Telegram account can access. Fo
 Run the script from the project directory:
 
 ```bash
-python tgscrapper.py
+python channel_batch_exporter.py
 ```
 
 On the first run, Telethon will ask you to sign in using your Telegram phone number and verification code. Depending on your account settings, it may also ask for your two-step verification password. The login session is saved locally and reused on later runs.
